@@ -1,0 +1,46 @@
+{
+  "farm_info": {
+    "name": "Farm_003",
+    "location": "Canada",
+    "area_ha": 200.0,
+    "ecodistrict": "1103",
+    "province": "Manitoba"
+  },
+  "soil_landscape": {
+    "soil_type": "Gray Luvisol",
+    "soil_texture": "Heavy Clay",
+    "drainage": "Poorly Drained",
+    "slope": "5-8%",
+    "landscape_position": "Lower Slope"
+  },
+  "crop_management": {
+    "fertilizer_rate": 250.0,
+    "tillage_type": 0.9,
+    "crop_type": 3,
+    "irrigation": 0.8,
+    "residue_return": 0.4,
+    "cover_crop": 0.6
+  },
+  "soil_properties": {
+    "initial_soc": 3.2,
+    "soil_ph": 5.9,
+    "soil_texture_code": 3,
+    "bulk_density": 1.1,
+    "clay_content": 55.0
+  },
+  "livestock": {
+    "livestock_units": 50.0,
+    "manure_rate": 100.0,
+    "manure_management": 3
+  },
+  "energy_use": {
+    "diesel_fuel": 85.0,
+    "electricity_use": 200.0
+  },
+  "environmental": {
+    "temperature": 22.0,
+    "precipitation": 160.0,
+    "elevation": 400.0
+  }
+}
+

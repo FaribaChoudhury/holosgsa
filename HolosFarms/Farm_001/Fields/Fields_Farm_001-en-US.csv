@@ -1,0 +1,4 @@
+﻿Phase Number,Name,Area(ha),Current Year,Crop Year,Crop Type,Tillage Type,Yield(kg ha^-1),Nitrogen Fertilizer Rate(kg N ha^-1),Phosphorous Fertilizer Rate(kg P ha^-1),Is Irrigated,Amount Of Irrigation(mm),PercentageOfStrawReturnedToSoil(%),Is Pesticide Used,Number Of Pesticide Passes,
+1,Wheat_Field_1,50,2023,2023,Spring wheat,Reduced,3000,100,20,False,0,80,False,0,
+2,Canola_Field_1,40,2023,2023,Canola,No-till,2200,120,25,False,0,90,True,2,
+3,Barley_Field_1,30,2023,2023,Barley,Intensive,3500,85,18,False,0,75,True,1,

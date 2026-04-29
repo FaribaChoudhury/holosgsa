@@ -1,0 +1,46 @@
+{
+  "farm_info": {
+    "name": "Farm_001",
+    "location": "Canada",
+    "area_ha": 100.0,
+    "ecodistrict": "1101",
+    "province": "Saskatchewan"
+  },
+  "soil_landscape": {
+    "soil_type": "Black Chernozem",
+    "soil_texture": "Clay Loam",
+    "drainage": "Well Drained",
+    "slope": "0-2%",
+    "landscape_position": "Upper Slope"
+  },
+  "crop_management": {
+    "fertilizer_rate": 120.0,
+    "tillage_type": 0.3,
+    "crop_type": 1,
+    "irrigation": 0.0,
+    "residue_return": 0.9,
+    "cover_crop": 0.0
+  },
+  "soil_properties": {
+    "initial_soc": 2.5,
+    "soil_ph": 6.8,
+    "soil_texture_code": 2,
+    "bulk_density": 1.2,
+    "clay_content": 35.0
+  },
+  "livestock": {
+    "livestock_units": 0.0,
+    "manure_rate": 0.0,
+    "manure_management": 1
+  },
+  "energy_use": {
+    "diesel_fuel": 45.0,
+    "electricity_use": 0.0
+  },
+  "environmental": {
+    "temperature": 12.0,
+    "precipitation": 80.0,
+    "elevation": 600.0
+  }
+}
+

@@ -1,0 +1,46 @@
+{
+  "farm_info": {
+    "name": "Farm_005",
+    "location": "Canada",
+    "area_ha": 300.0,
+    "ecodistrict": "1105",
+    "province": "Quebec"
+  },
+  "soil_landscape": {
+    "soil_type": "Gleysol",
+    "soil_texture": "Clay",
+    "drainage": "Very Poorly Drained",
+    "slope": "0-1%",
+    "landscape_position": "Depression"
+  },
+  "crop_management": {
+    "fertilizer_rate": 300.0,
+    "tillage_type": 1.0,
+    "crop_type": 5,
+    "irrigation": 1.0,
+    "residue_return": 0.2,
+    "cover_crop": 0.1
+  },
+  "soil_properties": {
+    "initial_soc": 4.5,
+    "soil_ph": 6.1,
+    "soil_texture_code": 3,
+    "bulk_density": 0.9,
+    "clay_content": 65.0
+  },
+  "livestock": {
+    "livestock_units": 100.0,
+    "manure_rate": 200.0,
+    "manure_management": 4
+  },
+  "energy_use": {
+    "diesel_fuel": 120.0,
+    "electricity_use": 300.0
+  },
+  "environmental": {
+    "temperature": 25.0,
+    "precipitation": 200.0,
+    "elevation": 200.0
+  }
+}
+

@@ -1,0 +1,33 @@
+{
+  "farm_info": {
+    "name": "Test_Farm",
+    "location": "Canada",
+    "area_ha": 100.0
+  },
+  "crop_management": {
+    "fertilizer_rate": 150.0,
+    "tillage_type": 0.5,
+    "crop_type": 1,
+    "irrigation": 0.0,
+    "residue_return": 0.8,
+    "cover_crop": 0.0
+  },
+  "soil_properties": {
+    "initial_soc": 2.0,
+    "soil_ph": 6.5,
+    "soil_texture": 2
+  },
+  "livestock": {
+    "livestock_units": 0.0,
+    "manure_rate": 0.0,
+    "manure_management": 1
+  },
+  "energy_use": {
+    "diesel_fuel": 50.0
+  },
+  "environmental": {
+    "temperature": 15.0,
+    "precipitation": 100.0
+  }
+}
+

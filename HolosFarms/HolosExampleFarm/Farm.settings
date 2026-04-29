@@ -1,0 +1,127 @@
+#Polygon ID: 793006
+Yield Assignment Method = SmallAreaData
+Path To Custom Yield Input File = 
+Polygon Number = 793006
+Latitude = 0
+Longitude = 0
+Use Custom Starting Soil Organic Carbon Value = False
+Starting SOC Value = 0
+Residue Input Calculation Method = Default
+Soil Data Acquisition Method = Default
+Carbon Concentration  (kg kg^-1) = 0.45
+Emergence Day = 141
+Ripening Day = 197
+Variance = 300
+Alfa = 0.7
+Decomposition Minimum Temperature  (°C) = -3.78
+Decomposition Maximum Temperature  (°C) = 30
+Moisture Response Function At Saturation = 0.42
+Moisture Response Function At Wilting Point = 0.18
+
+#Annual Crops
+Percentage Of Product Returned To Soil For Annuals = 2
+Percentage Of Straw Returned To Soil For Annuals = 100
+Percentage Of Roots Returned To Soil For Annuals = 100
+
+#Silage Crops
+Percentage Of Product Yield Returned To Soil For Silage Crops = 2
+Percentage Of Roots Returned To Soil For Silage Crops = 100
+
+#Cover Crops
+Percentage Of Product Yield Returned To Soil For Cover Crops = 100
+Percentage Of Product Yield Returned To Soil For Cover Crops Forage = 35
+Percentage Of Product Yield Returned To Soil For Cover Crops Produce = 0
+Percentage Of Straw Returned To Soil For Cover Crops = 100
+Percentage Of Roots Returned To Soil For Cover Crops = 100
+
+#Root crops
+Percentage Of Product Returned To Soil For Root Crops = 0
+Percentage Of Straw Returned To Soil For Root Crops = 100
+
+#Perennial Crops
+Percentage Of Product Returned To Soil For Perennials = 35
+Percentage Of Roots Returned To Soil For Perennials = 100
+
+#Rangeland
+Percentage Of Product Returned To Soil For Rangeland Due To Harvest Loss = 35
+Percentage Of Roots Returned To Soil For Rangeland = 100
+
+#Fodder Corn
+Percentage Of Product Returned To Soil For Fodder Corn = 35
+Percentage Of Roots Returned To Soil For Fodder Corn = 100
+Decomposition Rate Constant Young Pool = 0.8
+Decomposition Rate Constant Old Pool = 0.00605
+Old Pool Carbon N = 0.1
+NO Ratio = 0.1
+Emission Factor For Leaching And Runoff  (kg N2O-N (kg N)^-1) = 0.011
+Emission Factor For Volatilization  (kg N2O-N (kg N)^-1) = 0.01
+Fraction Of N Lost By Volatilization = 0.21
+Microbe Death = 0.2
+Denitrification = 0.5
+Carbon modelling strategy = IPCCTier2
+Run In Period Years = 15
+
+# ICBM/Climate
+Humification Coefficient Above Ground = 0.125
+Humification Coefficient Below Ground = 0.3
+Humification Coefficient Manure = 0.31
+Climate filename = climate.csv
+Climate Data Acquisition = SLC
+Use climate parameter instead of management factor = True
+Enable Carbon Modelling = True
+
+#Precipitation Data (mm)
+January Precipitation = 0
+February Precipitation = 0
+March Precipitation = 0
+April Precipitation = 0
+May Precipitation = 0
+June Precipitation = 0
+July Precipitation = 0
+August Precipitation = 0
+September Precipitation = 0
+October Precipitation = 0
+November Precipitation = 0
+December Precipitation = 0
+
+#Evapotranspiration Data (mm year^-1)
+January Potential Evapotranspiration = 0
+February Potential Evapotranspiration = 0
+March Potential Evapotranspiration = 0
+April Potential Evapotranspiration = 0
+May Potential Evapotranspiration = 0
+June Potential Evapotranspiration = 0
+July Potential Evapotranspiration = 0
+August Potential Evapotranspiration = 0
+September Potential Evapotranspiration = 0
+October Potential Evapotranspiration = 0
+November Potential Evapotranspiration = 0
+December Potential Evapotranspiration = 0
+
+#Temperature Data (°C)
+January Mean Temperature = 0
+February Mean Temperature = 0
+March Mean Temperature = 0
+April Mean Temperature = 0
+May Mean Temperature = 0
+June Mean Temperature = 0
+July Mean Temperature = 0
+August Mean Temperature = 0
+September Mean Temperature = 0
+October Mean Temperature = 0
+November Mean Temperature = 0
+December Mean Temperature = 0
+
+#Soil Data
+Province = Alberta
+Year Of Observation = 2025
+Ecodistrict ID = 793
+Soil Great Group = Regosol
+Soil functional category = Black
+Bulk Density = 1.45
+Soil Texture = Medium
+Soil Ph = 7
+Top Layer Thickness  (mm) = 1000
+Proportion Of Sand In Soil = 0.4
+Proportion Of Clay In Soil = 0.3
+Proportion Of Soil Organic Carbon = 1

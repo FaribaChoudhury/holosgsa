@@ -1,0 +1,8 @@
+# Demo parameters for Sobol run
+fertilizer_rate,0,300,float,kg/ha,Nitrogen fertilizer application rate
+initial_soc,0.1,5.0,float,%,Initial soil organic carbon content
+residue_return,0.0,1.0,float,proportion,Proportion of crop residue returned to soil
+temperature,10,30,float,Celsius,Average annual temperature
+precipitation,50,200,float,mm,Annual precipitation
+
+

@@ -1,0 +1,19 @@
+{
+  "holos": {
+    "cli_path": "holos",
+    "gui_path": "holos-gui",
+    "working_directory": "temp",
+    "timeout": 300
+  },
+  "model": {
+    "use_mock": true,
+    "mock_variance": 0.1
+  },
+  "outputs": {
+    "total_emissions": "Total greenhouse gas emissions (kg CO2-eq/ha)",
+    "co2_emissions": "CO2 emissions (kg CO2/ha)",
+    "ch4_emissions": "CH4 emissions (kg CH4/ha)",
+    "n2o_emissions": "N2O emissions (kg N2O/ha)",
+    "co2_equivalent": "CO2 equivalent emissions (kg CO2-eq/ha)"
+  }
+}

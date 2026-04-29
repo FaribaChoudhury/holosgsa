@@ -1,0 +1,46 @@
+{
+  "farm_info": {
+    "name": "Farm_004",
+    "location": "Canada",
+    "area_ha": 75.0,
+    "ecodistrict": "1104",
+    "province": "Ontario"
+  },
+  "soil_landscape": {
+    "soil_type": "Podzol",
+    "soil_texture": "Sandy",
+    "drainage": "Excessively Drained",
+    "slope": "8-12%",
+    "landscape_position": "Ridge"
+  },
+  "crop_management": {
+    "fertilizer_rate": 90.0,
+    "tillage_type": 0.1,
+    "crop_type": 4,
+    "irrigation": 0.0,
+    "residue_return": 0.95,
+    "cover_crop": 0.8
+  },
+  "soil_properties": {
+    "initial_soc": 1.2,
+    "soil_ph": 5.5,
+    "soil_texture_code": 1,
+    "bulk_density": 1.6,
+    "clay_content": 8.0
+  },
+  "livestock": {
+    "livestock_units": 10.0,
+    "manure_rate": 20.0,
+    "manure_management": 1
+  },
+  "energy_use": {
+    "diesel_fuel": 35.0,
+    "electricity_use": 50.0
+  },
+  "environmental": {
+    "temperature": 8.0,
+    "precipitation": 60.0,
+    "elevation": 1200.0
+  }
+}
+

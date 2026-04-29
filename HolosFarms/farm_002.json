@@ -1,0 +1,46 @@
+{
+  "farm_info": {
+    "name": "Farm_002",
+    "location": "Canada",
+    "area_ha": 150.0,
+    "ecodistrict": "1102",
+    "province": "Alberta"
+  },
+  "soil_landscape": {
+    "soil_type": "Brown Chernozem",
+    "soil_texture": "Sandy Loam",
+    "drainage": "Moderately Well Drained",
+    "slope": "2-5%",
+    "landscape_position": "Mid Slope"
+  },
+  "crop_management": {
+    "fertilizer_rate": 180.0,
+    "tillage_type": 0.7,
+    "crop_type": 2,
+    "irrigation": 0.3,
+    "residue_return": 0.6,
+    "cover_crop": 0.2
+  },
+  "soil_properties": {
+    "initial_soc": 1.8,
+    "soil_ph": 7.2,
+    "soil_texture_code": 1,
+    "bulk_density": 1.4,
+    "clay_content": 20.0
+  },
+  "livestock": {
+    "livestock_units": 25.0,
+    "manure_rate": 50.0,
+    "manure_management": 2
+  },
+  "energy_use": {
+    "diesel_fuel": 65.0,
+    "electricity_use": 100.0
+  },
+  "environmental": {
+    "temperature": 18.0,
+    "precipitation": 120.0,
+    "elevation": 800.0
+  }
+}
+
